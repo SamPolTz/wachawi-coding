@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+    <meta charset="UTF-8">
+    <title>Uchawi</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            background: #0f0f0f;
+            color: #ffffff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        .text {
+            font-size: 2.2rem;
+            font-weight: bold;
+            opacity: 0;
+            transform: scale(0.8);
+            transition: all 1.2s ease;
+            text-align: center;
+        }
+
+        .text.show {
+            opacity: 1;
+            transform: scale(1);
+        }
+    </style>
+</head>
+<body>
+
+<div class="text" id="magic">
+    “Wazee wa coding ni wachawi sanaa.”
+</div>
+
+<script>
+    setTimeout(() => {
+        document.getElementById("magic").classList.add("show");
+    }, 1200);
+</script>
+
+</body>
+</html>
